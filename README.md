@@ -1,5 +1,7 @@
 # Portfólio — Vitor Muniz
 
+![Prévia do portfólio principal](assets/capa.png)
+
 Este é o meu portfólio principal. Eu criei este site para apresentar quem eu sou, o que estou estudando e os projetos que venho construindo na transição da Engenharia de Software para o Design.
 
 Site publicado: https://vitor-muniz-design.github.io/
@@ -39,3 +41,9 @@ Este projeto me ensinou a transformar referências visuais em uma página real, 
 Também criei um segundo portfólio, com outra direção visual e outro objetivo: https://vitor-muniz-design.github.io/portfolio-modelo-2/
 
 Os dois continuam separados de propósito. São portas diferentes para apresentar o mesmo caminho.
+
+
+## English summary
+
+This is my main portfolio website, built with HTML, CSS and JavaScript to present my transition from Software Engineering to Design.
+
